@@ -1,0 +1,14 @@
+app/
+ ├─ java/com/example/dualpane/
+ │   ├─ MainActivity.kt
+ │   └─ FileAdapter.kt
+ ├─ res/layout/
+ │   ├─ activity_main.xml
+ │   └─ item_file.xml
+ ├─ res/values/
+ │   └─ themes.xml
+ ├─ AndroidManifest.xml
+ └─ build.gradle (Module)
+
+
+Siap dikompilasi di Android Studio
